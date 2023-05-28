@@ -17,7 +17,6 @@ For a simple example, lets use Chunky to add a 1000 block border around spawn in
 To start, make sure auto replacing bedrock is turned on by setting it to true in config.yml below.
 
 ```yaml
-# NOTE: TURNING THIS ON WILL HEAVILY LAG AND SOMETIMES CRASH YOUR SERVER IF USED INCORRECTLY!!
 # If true: All bedrock near the bottom of the world will automatically be replaced with set block when a new chunk is loaded.
 # If false: Bedrock will be unchanged.
 # Default: false
