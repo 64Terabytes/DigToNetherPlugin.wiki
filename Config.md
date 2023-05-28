@@ -43,7 +43,7 @@ air_replacement: COBBLESTONE
 ```
 
 ### Automatically replacing bedrock in new chunks
-Insert warnings and information about this once a page has been made
+Since using this feature incorrectly will heavily lag and sometimes crash your server if used incorrectly, a full guide is available [here](https://github.com/64Terabytes/DigToNetherPlugin/wiki/Replacing-Bedrock).
 
 ### Disable Nether portals
 If you would like players to access The Nether only by digging, this setting is for you. When a Nether Portal is lit, the event that allows it to light will be canceled. Which results in an empty portal frame. This setting however **wont** remove existing Nether Portal's, those will have to be removed manually.
