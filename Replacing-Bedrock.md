@@ -20,7 +20,7 @@ To start, make sure auto replacing bedrock is turned on by setting it to true in
 # If true: All bedrock near the bottom of the world will automatically be replaced with set block when a new chunk is loaded.
 # If false: Bedrock will be unchanged.
 # Default: false
-replace_bedrock_in_new_chunk: false
+replace_bedrock_in_new_chunk: true
 ```
 You can set the block that's replaced by using the same example above. If you join the server and start lagging heavily, just give it some time to settle down and continue.
 
